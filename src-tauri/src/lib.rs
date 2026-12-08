@@ -23,6 +23,7 @@ mod migrate;
 mod processing;
 mod secrets;
 pub mod supercharger;
+mod tls;
 mod updater;
 
 use std::path::PathBuf;
@@ -76,6 +77,7 @@ pub fn create_main_window(app: &tauri::AppHandle) -> tauri::Result<()> {
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+    tls::install();
     let app = tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_opener::init())

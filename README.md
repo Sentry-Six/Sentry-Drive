@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://github.com/Sentry-Six/Sentry-Drive/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sentry-Six/Sentry-Drive"></a>
   <a href="https://discord.gg/9QZEzVwdnt"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white"></a>
+  <a href="https://opencollective.com/sentry-six"><img alt="Open Collective" src="https://img.shields.io/badge/Open%20Collective-donate-7FADF2?logo=opencollective&logoColor=white"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
 </p>
 
@@ -80,6 +81,10 @@ npm run build          # release build for this machine (add -- --target univers
 - `THIRD-PARTY-NOTICES.txt` holds Sentry Drive's license and those of the libraries, fonts, map data and Rust crates it's built with. It ships with every package and opens from Settings › Support › Licenses. After changing dependencies, run `python3 -I scripts/third-party-notices.py` (CI checks it's current).
 - `npm run update:superchargers` regenerates the bundled Supercharger catalog (`assets/tesla-superchargers.json`) from OpenStreetMap.
 - Releases are built by `.github/workflows/build.yml` when a GitHub release is published. Besides the installers and the Tauri updater manifest (`latest.json`), it publishes `latest-mac.yml`, `latest.yml` and `latest-linux.yml` so installs of the old Electron version (1.6.x and earlier) update straight to the current version.
+
+## Support
+
+Sentry Six is built by a small volunteer team. Donations through [Open Collective](https://opencollective.com/sentry-six) pay for our server, domains and Apple Developer account, and the rest goes to the hardware we test on. Every expense is public.
 
 ## Credits
 Originally created by [JeffFromTheIRS](https://github.com/JeffFromTheIRS), derived from the [Sentry USB project](https://github.com/Sentry-Six/Sentry-USB-Rusty). UI made with the help of Claude.
