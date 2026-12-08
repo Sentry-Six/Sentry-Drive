@@ -2006,7 +2006,7 @@ https://github.com/RustCrypto/formats
 Copyright (c) 2020-2026 The RustCrypto Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-cookie 0.18.2 (MIT OR Apache-2.0)
+cookie 0.18.3 (MIT OR Apache-2.0)
 https://github.com/SergioBenitez/cookie-rs
 Copyright (c) 2017 Sergio Benitez
 Copyright (c) 2014 Alex Crichton
